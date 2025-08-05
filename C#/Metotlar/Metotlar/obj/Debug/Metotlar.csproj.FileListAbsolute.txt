@@ -1,0 +1,8 @@
+C:\Users\sevva\OneDrive\Masaüstü\C#\Metotlar\Metotlar\bin\Debug\Metotlar.exe.config
+C:\Users\sevva\OneDrive\Masaüstü\C#\Metotlar\Metotlar\bin\Debug\Metotlar.exe
+C:\Users\sevva\OneDrive\Masaüstü\C#\Metotlar\Metotlar\bin\Debug\Metotlar.pdb
+C:\Users\sevva\OneDrive\Masaüstü\C#\Metotlar\Metotlar\obj\Debug\Metotlar.csproj.AssemblyReference.cache
+C:\Users\sevva\OneDrive\Masaüstü\C#\Metotlar\Metotlar\obj\Debug\Metotlar.csproj.CoreCompileInputs.cache
+C:\Users\sevva\OneDrive\Masaüstü\C#\Metotlar\Metotlar\obj\Debug\Metotlar.exe
+C:\Users\sevva\OneDrive\Masaüstü\C#\Metotlar\Metotlar\obj\Debug\Metotlar.pdb
+C:\Users\sevva\OneDrive\Masaüstü\C#\Metotlar\Metotlar\obj\Debug\Metotlar.exe.config

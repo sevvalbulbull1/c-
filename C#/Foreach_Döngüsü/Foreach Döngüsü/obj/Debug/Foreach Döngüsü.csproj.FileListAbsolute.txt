@@ -1,0 +1,8 @@
+C:\Users\sevva\OneDrive\Masaüstü\C#\Foreach_Döngüsü\Foreach Döngüsü\bin\Debug\Foreach Döngüsü.exe.config
+C:\Users\sevva\OneDrive\Masaüstü\C#\Foreach_Döngüsü\Foreach Döngüsü\bin\Debug\Foreach Döngüsü.exe
+C:\Users\sevva\OneDrive\Masaüstü\C#\Foreach_Döngüsü\Foreach Döngüsü\bin\Debug\Foreach Döngüsü.pdb
+C:\Users\sevva\OneDrive\Masaüstü\C#\Foreach_Döngüsü\Foreach Döngüsü\obj\Debug\Foreach Döngüsü.csproj.AssemblyReference.cache
+C:\Users\sevva\OneDrive\Masaüstü\C#\Foreach_Döngüsü\Foreach Döngüsü\obj\Debug\Foreach Döngüsü.csproj.CoreCompileInputs.cache
+C:\Users\sevva\OneDrive\Masaüstü\C#\Foreach_Döngüsü\Foreach Döngüsü\obj\Debug\Foreach Döngüsü.exe
+C:\Users\sevva\OneDrive\Masaüstü\C#\Foreach_Döngüsü\Foreach Döngüsü\obj\Debug\Foreach Döngüsü.pdb
+C:\Users\sevva\OneDrive\Masaüstü\C#\Foreach_Döngüsü\Foreach Döngüsü\obj\Debug\Foreach Döngüsü.exe.config

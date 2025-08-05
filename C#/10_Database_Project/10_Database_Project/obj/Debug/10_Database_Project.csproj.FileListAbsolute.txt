@@ -1,0 +1,8 @@
+C:\Users\sevva\OneDrive\Masaüstü\C#\10_Database_Project\10_Database_Project\bin\Debug\10_Database_Project.exe.config
+C:\Users\sevva\OneDrive\Masaüstü\C#\10_Database_Project\10_Database_Project\bin\Debug\10_Database_Project.exe
+C:\Users\sevva\OneDrive\Masaüstü\C#\10_Database_Project\10_Database_Project\bin\Debug\10_Database_Project.pdb
+C:\Users\sevva\OneDrive\Masaüstü\C#\10_Database_Project\10_Database_Project\obj\Debug\10_Database_Project.csproj.AssemblyReference.cache
+C:\Users\sevva\OneDrive\Masaüstü\C#\10_Database_Project\10_Database_Project\obj\Debug\10_Database_Project.csproj.CoreCompileInputs.cache
+C:\Users\sevva\OneDrive\Masaüstü\C#\10_Database_Project\10_Database_Project\obj\Debug\10_Database_Project.exe
+C:\Users\sevva\OneDrive\Masaüstü\C#\10_Database_Project\10_Database_Project\obj\Debug\10_Database_Project.pdb
+C:\Users\sevva\OneDrive\Masaüstü\C#\10_Database_Project\10_Database_Project\obj\Debug\10_Database_Project.exe.config

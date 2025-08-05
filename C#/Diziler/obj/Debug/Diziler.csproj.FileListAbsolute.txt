@@ -1,0 +1,8 @@
+C:\Users\sevva\OneDrive\Masaüstü\C#\Diziler\Diziler\bin\Debug\Diziler.exe.config
+C:\Users\sevva\OneDrive\Masaüstü\C#\Diziler\Diziler\bin\Debug\Diziler.exe
+C:\Users\sevva\OneDrive\Masaüstü\C#\Diziler\Diziler\bin\Debug\Diziler.pdb
+C:\Users\sevva\OneDrive\Masaüstü\C#\Diziler\Diziler\obj\Debug\Diziler.csproj.AssemblyReference.cache
+C:\Users\sevva\OneDrive\Masaüstü\C#\Diziler\Diziler\obj\Debug\Diziler.csproj.CoreCompileInputs.cache
+C:\Users\sevva\OneDrive\Masaüstü\C#\Diziler\Diziler\obj\Debug\Diziler.exe
+C:\Users\sevva\OneDrive\Masaüstü\C#\Diziler\Diziler\obj\Debug\Diziler.pdb
+C:\Users\sevva\OneDrive\Masaüstü\C#\Diziler\Diziler\obj\Debug\Diziler.exe.config

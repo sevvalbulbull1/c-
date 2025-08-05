@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sevva\\OneDrive\\Masa\u00FCst\u00FC\\C#\\Foreach_D\u00F6ng\u00FCs\u00FC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FFFDEDCF-46BE-4D7D-88AF-FEDCBE6B76BC}|Foreach D\u00F6ng\u00FCs\u00FC\\Foreach D\u00F6ng\u00FCs\u00FC.csproj|c:\\users\\sevva\\onedrive\\masa\u00FCst\u00FC\\c#\\foreach_d\u00F6ng\u00FCs\u00FC\\foreach d\u00F6ng\u00FCs\u00FC\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFFDEDCF-46BE-4D7D-88AF-FEDCBE6B76BC}|Foreach D\u00F6ng\u00FCs\u00FC\\Foreach D\u00F6ng\u00FCs\u00FC.csproj|solutionrelative:foreach d\u00F6ng\u00FCs\u00FC\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sevva\\OneDrive\\Masa\u00FCst\u00FC\\C#\\Foreach_D\u00F6ng\u00FCs\u00FC\\Foreach D\u00F6ng\u00FCs\u00FC\\Program.cs",
+              "RelativeDocumentMoniker": "Foreach D\u00F6ng\u00FCs\u00FC\\Program.cs",
+              "ToolTip": "C:\\Users\\sevva\\OneDrive\\Masa\u00FCst\u00FC\\C#\\Foreach_D\u00F6ng\u00FCs\u00FC\\Foreach D\u00F6ng\u00FCs\u00FC\\Program.cs",
+              "RelativeToolTip": "Foreach D\u00F6ng\u00FCs\u00FC\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwA0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T13:40:13.902Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
